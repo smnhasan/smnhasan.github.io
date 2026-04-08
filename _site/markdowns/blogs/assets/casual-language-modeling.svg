@@ -1,0 +1,46 @@
+<svg width="100%" viewBox="0 0 680 170" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Causal Language Modeling Objective</title>
+  <desc>Each token in a sequence attends to all previous tokens; the model predicts the next token at every position</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Token boxes -->
+  <!-- Token 1 -->
+  <rect x="40" y="60" width="80" height="40" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="80" y="85" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="500" fill="#3C3489">The</text>
+
+  <!-- Token 2 -->
+  <rect x="148" y="60" width="80" height="40" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="188" y="85" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="500" fill="#3C3489">cat</text>
+
+  <!-- Token 3 -->
+  <rect x="256" y="60" width="80" height="40" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="296" y="85" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="500" fill="#3C3489">sat</text>
+
+  <!-- Token 4 -->
+  <rect x="364" y="60" width="80" height="40" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="404" y="85" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="500" fill="#3C3489">on</text>
+
+  <!-- Token 5 — to be predicted -->
+  <rect x="472" y="55" width="90" height="50" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="517" y="77" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="500" fill="#633806">the ?</text>
+  <text x="517" y="95" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#854F0B">predict next</text>
+
+  <!-- Arrows from input tokens to prediction -->
+  <line x1="120" y1="80" x2="147" y2="80" stroke="#B5D4F4" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="228" y1="80" x2="255" y2="80" stroke="#B5D4F4" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="336" y1="80" x2="363" y2="80" stroke="#B5D4F4" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="444" y1="80" x2="471" y2="80" stroke="#EF9F27" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Causal mask lines (dashed, from earlier tokens arching over) -->
+  <path d="M80 60 Q80 30 517 55" fill="none" stroke="#AFA9EC" stroke-width="0.8" stroke-dasharray="4 3" opacity="0.5"/>
+  <path d="M188 60 Q188 38 517 55" fill="none" stroke="#AFA9EC" stroke-width="0.8" stroke-dasharray="4 3" opacity="0.5"/>
+  <path d="M296 60 Q296 44 517 55" fill="none" stroke="#AFA9EC" stroke-width="0.8" stroke-dasharray="4 3" opacity="0.5"/>
+
+  <!-- Label -->
+  <text x="80" y="140" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#888780">Input tokens (context)</text>
+  <text x="517" y="140" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#854F0B">Target (label)</text>
+</svg>

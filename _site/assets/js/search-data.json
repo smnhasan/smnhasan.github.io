@@ -1,0 +1,184 @@
+{"0": {
+    "doc": "Resume & Experience",
+    "title": "S M Nahid Hasan",
+    "content": "NLP / Voice AI Engineer . 📍 Dhaka, Bangladesh 📞 +8801788189509 📧 smhasan.ruet.ece17@gmail.com 🔗 LinkedIn | GitHub | LeetCode . Download Resume (PDF) . ",
+    "url": "/about/#s-m-nahid-hasan",
+    
+    "relUrl": "/about/#s-m-nahid-hasan"
+  },"1": {
+    "doc": "Resume & Experience",
+    "title": "Technical Skills",
+    "content": ". | Voice / Speech: STT (Whisper Fine-tuning), TTS, Translation Models, Streaming Voice Pipelines, Multilingual ASR | LLM &amp; NLP: LangChain, LlamaIndex, Hugging Face, LoRA, QLoRA, SFT, DPO, GRPO, RAG, Prompt Engineering, RAGAS, RASA | ML / DL: PyTorch, TensorFlow, Scikit-learn, Transformer Architectures | Backend &amp; DevOps: FastAPI, Flask, WebSocket, Docker, Fabric, REST &amp; Streaming APIs | Databases: ChromaDB, FAISS, Pinecone, Redis, MySQL, MongoDB, Firebase | Languages: Python, C++, C#, JavaScript, HTML, CSS | . ",
+    "url": "/about/#technical-skills",
+    
+    "relUrl": "/about/#technical-skills"
+  },"2": {
+    "doc": "Resume & Experience",
+    "title": "Experience",
+    "content": "Software Engineer (Machine Learning) . Nascenia | Dhaka, Bangladesh (Jan 2025 – Present) . | Designed and deployed a production RAG voice bot integrating STT, TTS, and LLMs with streaming pipelines. | Fine-tuned Whisper-based STT and TTS models for the Bengali domain. | Applied Continual Pretraining, SFT, DPO, GRPO, LoRA, QLoRA for LLM optimization. | Delivered multilingual RAG chatbots for MyGov, Muktopaath, ISEC, Teachers’ Portal, eCourt. | Built retriever &amp; reranker pipelines and reduced hallucination via prompt engineering. | Developed APIs using FastAPI, Flask, WebSocket. | Conducted AI workshops at 7+ universities. | . Jr. Software Engineer (Machine Learning) . Nascenia | Dhaka, Bangladesh (Oct 2023 – Dec 2024) . | Built RAG chatbot POCs and fine-tuned LLMs using LoRA/QLoRA. | Fine-tuned STT, TTS, and translation models. | Designed end-to-end chat architecture with RASA + RAG integration. | Developed retriever, reranker, and prompt optimization pipelines. | Built rule-based RASA systems for structured conversations. | . Game Developer (Freelance) . Qubitech | Dhaka, Bangladesh (Jun 2023 – Sep 2023) . | Built a 3D multiplayer game using Unity (C#) and Photon SDK. | Integrated voice chat (Agora.io) and backend using Node.js + MongoDB. | . ",
+    "url": "/about/#experience",
+    
+    "relUrl": "/about/#experience"
+  },"3": {
+    "doc": "Resume & Experience",
+    "title": "Education",
+    "content": "Rajshahi University of Engineering &amp; Technology (RUET) BSc in Electrical &amp; Computer Engineering | Jan 2018 – March 2024 . | CGPA: 3.29 / 4.00 (Last 4 semesters: 3.60 / 4.00) | . ",
+    "url": "/about/#education",
+    
+    "relUrl": "/about/#education"
+  },"4": {
+    "doc": "Resume & Experience",
+    "title": "Research &amp; Interests",
+    "content": "Published Paper . Embedded System-Based Malaria Diagnosis using Lightweight Deep Learning 📖 International Journal of Imaging Systems and Technology, 2024 🔗 doi.org/10.1002/ima.23205 . Thesis . Multi-task Learning for Skin Lesion Segmentation and Classification using GAN . Interests . Voice AI, Speech Processing (STT/TTS), LLMs, Multilingual NLP, Multimodal AI . ",
+    "url": "/about/#research--interests",
+    
+    "relUrl": "/about/#research--interests"
+  },"5": {
+    "doc": "Resume & Experience",
+    "title": "Achievements",
+    "content": ". | 🥈 Freshers’ Runner-up — RUET GyanJam Programming Contest | 🏆 67th — KUET IUPC 2019 | 🏆 62nd — DUET IUPC 2019 | 💻 Solved 1500+ problems across Codeforces, LeetCode, AtCoder | 🧠 Participated in 150+ programming contests | . ",
+    "url": "/about/#achievements",
+    
+    "relUrl": "/about/#achievements"
+  },"6": {
+    "doc": "Resume & Experience",
+    "title": "References",
+    "content": "Md. Robiul Islam Assistant Professor, RUET 📞 +8801918744571 | 📧 robiul@ece.ruet.ac.bd . Nayeem Hasan Site Reliability Engineer, Optimizely 📞 +8801771199905 | 📧 nayeem.ruet.cse@gmail.com . ",
+    "url": "/about/#references",
+    
+    "relUrl": "/about/#references"
+  },"7": {
+    "doc": "Resume & Experience",
+    "title": "Resume & Experience",
+    "content": " ",
+    "url": "/about/",
+    
+    "relUrl": "/about/"
+  },"8": {
+    "doc": "Blog",
+    "title": "Blogs",
+    "content": "Welcome to my blog! Here is where I post my thoughts, tutorials, and research on Voice AI, NLP, and Machine Learning. ",
+    "url": "/blogs/#blogs",
+    
+    "relUrl": "/blogs/#blogs"
+  },"9": {
+    "doc": "Blog",
+    "title": "Blog",
+    "content": " ",
+    "url": "/blogs/",
+    
+    "relUrl": "/blogs/"
+  },"10": {
+    "doc": "Home",
+    "title": "👋 Hello, I’m S M Nahid Hasan",
+    "content": "NLP / Voice AI Engineer . NLP / Voice AI Engineer with 2.5+ years of production experience building and shipping end-to-end voice and language AI systems. Proven track record in fine-tuning and deploying STT, TTS, and LLMs for multilingual (Bengali &amp; English) products used by thousands on national platforms. Skilled in RAG, low-latency streaming APIs, and advanced LLM training (SFT, DPO, GRPO, LoRA, QLoRA). 📧 smhasan.ruet.ece17@gmail.com • 💼 LinkedIn • 🐙 GitHub • 💻 LeetCode . ",
+    "url": "/#-hello-im-s-m-nahid-hasan",
+    
+    "relUrl": "/#-hello-im-s-m-nahid-hasan"
+  },"11": {
+    "doc": "Home",
+    "title": "🚀 Quick Highlights",
+    "content": ". | Production Voice AI: Designed and deployed robust RAG voice bots integrating STT, TTS, and LLMs with streaming pipelines via WebSockets. | Multilingual Impact: Delivered 7+ production chatbots for national platforms in Bangladesh (MyGov, Muktopaath, eCourt, Teachers’ Portal). | Core Technologies: Specialized in LangChain, LlamaIndex, Whisper, FastAPI, and efficiency-focused model optimization (SFT, DPO, GRPO, LoRA, QLoRA). | . Explore My Profile . | 📄 Resume &amp; Experience | 💻 Projects | 📝 Blogs | . Download Resume (PDF) . Passionate about Voice AI, Speech Processing, and scaling Multilingual LLM systems for real-world impact. ",
+    "url": "/#-quick-highlights",
+    
+    "relUrl": "/#-quick-highlights"
+  },"12": {
+    "doc": "Home",
+    "title": "Home",
+    "content": " ",
+    "url": "/",
+    
+    "relUrl": "/"
+  },"13": {
+    "doc": "Projects",
+    "title": "Projects &amp; Publications",
+    "content": "A collection of my production-level developments and research work in Voice AI, NLP, and Machine Learning. ",
+    "url": "/projects/#projects--publications",
+    
+    "relUrl": "/projects/#projects--publications"
+  },"14": {
+    "doc": "Projects",
+    "title": "🚀 Projects",
+    "content": "Production Voice AI Pipeline (RAG Voice Bot) . Technologies: Whisper, FastAPI, LangChain, WebSocket . Built a scalable, real-time voice artificial intelligence pipeline capable of handling streaming audio and responding with minimal latency. | Developed a real-time STT → LLM (RAG) → TTS pipeline. | Delivered streaming voice responses efficiently via WebSocket. | Integrated LangChain and LlamaIndex for the RAG system to ensure factually grounded interactions. | . Multilingual RAG Chatbot Platform (A2i - Govt. of Bangladesh) . Technologies: RASA, LangChain, LlamaIndex, Ollama, FastAPI, Docker . Designed and implemented an extensive chatbot platform servicing various national-level portals. | Developed 7 production chatbots serving thousands of users daily. | Built automated knowledge pipelines and structured a robust RAG evaluation framework using RAGAS. | Implemented zero-downtime deployments and integrated analytics to monitor and optimize chatbot performance. | . ",
+    "url": "/projects/#-projects",
+    
+    "relUrl": "/projects/#-projects"
+  },"15": {
+    "doc": "Projects",
+    "title": "📚 Publications &amp; Research",
+    "content": "Embedded System-Based Malaria Diagnosis using Lightweight Deep Learning 📖 International Journal of Imaging Systems and Technology, 2024 🔗 https://doi.org/10.1002/ima.23205 . Thesis: Multi-task Learning for Skin Lesion Segmentation and Classification using GAN Explored the capabilities of Generative Adversarial Networks for segmenting and classifying medical imagery effectively under multi-task constraints. ",
+    "url": "/projects/#-publications--research",
+    
+    "relUrl": "/projects/#-publications--research"
+  },"16": {
+    "doc": "Projects",
+    "title": "Projects",
+    "content": " ",
+    "url": "/projects/",
+    
+    "relUrl": "/projects/"
+  },"17": {
+    "doc": "The Stages of LLM Training: From Raw Text to Aligned AI",
+    "title": "The Stages of LLM Training: From Raw Text to Aligned AI",
+    "content": "Large language models don’t emerge from a single training run. They are built in distinct, carefully engineered stages — each one layering new capabilities onto the last. Understanding these stages gives you a genuine intuition for why modern LLMs behave the way they do. ",
+    "url": "/markdowns/blogs/sample-post.html",
+    
+    "relUrl": "/markdowns/blogs/sample-post.html"
+  },"18": {
+    "doc": "The Stages of LLM Training: From Raw Text to Aligned AI",
+    "title": "Overview: The Three-Stage Pipeline",
+    "content": "At the highest level, LLM training follows a three-stage arc: . Each stage builds on the previous one: a pre-trained base model is fine-tuned on instructions, then aligned with human feedback. Let’s walk through each stage in depth. ",
+    "url": "/markdowns/blogs/sample-post.html#overview-the-three-stage-pipeline",
+    
+    "relUrl": "/markdowns/blogs/sample-post.html#overview-the-three-stage-pipeline"
+  },"19": {
+    "doc": "The Stages of LLM Training: From Raw Text to Aligned AI",
+    "title": "Stage 1: Pre-training — Learning Language from Scratch",
+    "content": "Pre-training is the foundation of everything. The model is trained on an enormous corpus — often trillions of tokens scraped from the web, books, code, and academic papers — with a single objective: predict the next token. The data pipeline . The training objective: causal language modeling . The model sees a sequence of tokens and must predict the next one at each position. Over billions of gradient steps and trillions of examples, it learns grammar, facts, reasoning patterns, and code — all from predicting what comes next. What the model learns . During pre-training, the model internalises a vast compressed representation of human knowledge. It learns syntax, semantics, factual associations, common-sense reasoning, and stylistic patterns — purely from predicting tokens. This stage is compute-intensive: training a frontier model requires thousands of GPUs running for weeks to months. Scaling laws . A key insight from pre-training research is that model capability scales predictably with compute: . The Chinchilla scaling laws (Hoffmann et al., 2022) established that both model size and token count must scale together for efficient training — a finding that fundamentally changed how frontier labs allocate compute. ",
+    "url": "/markdowns/blogs/sample-post.html#stage-1-pre-training--learning-language-from-scratch",
+    
+    "relUrl": "/markdowns/blogs/sample-post.html#stage-1-pre-training--learning-language-from-scratch"
+  },"20": {
+    "doc": "The Stages of LLM Training: From Raw Text to Aligned AI",
+    "title": "Stage 2: Supervised Fine-Tuning (SFT) — Teaching It to Be Helpful",
+    "content": "A pre-trained base model is a powerful text predictor, but it doesn’t know how to be a useful assistant. It will happily complete “Write me a poem” by generating more writing prompts. Stage 2 fixes this. What SFT does . In supervised fine-tuning, the model is trained on a curated dataset of (prompt, ideal response) pairs. Human annotators write high-quality demonstrations of desired behaviour: following instructions, answering questions, formatting output correctly, declining harmful requests. What changes during SFT . SFT updates the model weights using standard cross-entropy loss — the same loss function as pre-training — but the labels are now curated ideal responses rather than raw internet text. The model learns: . | Format: how to structure answers (bullet points, code blocks, caveats) | Tone: helpful, clear, and appropriately cautious | Instruction following: interpreting diverse user intents correctly | Refusal: declining harmful or out-of-scope requests | . SFT typically uses far fewer tokens than pre-training (thousands to hundreds of thousands of examples vs. trillions), but data quality matters enormously. A small, excellent SFT dataset outperforms a large noisy one. ",
+    "url": "/markdowns/blogs/sample-post.html#stage-2-supervised-fine-tuning-sft--teaching-it-to-be-helpful",
+    
+    "relUrl": "/markdowns/blogs/sample-post.html#stage-2-supervised-fine-tuning-sft--teaching-it-to-be-helpful"
+  },"21": {
+    "doc": "The Stages of LLM Training: From Raw Text to Aligned AI",
+    "title": "Stage 3: Alignment — Making It Safe and Honest",
+    "content": "Fine-tuning on demonstrations improves helpfulness, but it doesn’t fully align the model with nuanced human preferences. What makes a response “better” is often subtle and difficult to capture in explicit demonstrations. Stage 3 addresses this using reinforcement learning from human feedback (RLHF). The RLHF loop . Step-by-step breakdown . Step 1 — Comparison data collection. The SFT model generates multiple responses to the same prompt. Human raters evaluate these side-by-side and indicate which is preferable — and crucially, why. Step 2 — Reward model training. A separate neural network (the reward model) is trained on the human preference data. It learns to predict which response a human would prefer, effectively encoding human judgment as a differentiable scalar reward. Step 3 — Reinforcement learning. The main model (the “policy”) is updated using Proximal Policy Optimization (PPO) to maximise the reward model’s score. A KL divergence penalty against the original SFT model prevents the policy from drifting too far — a phenomenon called “reward hacking.” . Constitutional AI and direct preference optimization . RLHF is not the only alignment approach. Anthropic’s Constitutional AI (CAI) trains the model to critique and revise its own outputs against a set of principles, reducing dependence on human labelers for safety-related judgments. Direct Preference Optimization (DPO), proposed in 2023, sidesteps the reward model entirely by reformulating the RLHF objective into a supervised loss — simpler and often equally effective. ",
+    "url": "/markdowns/blogs/sample-post.html#stage-3-alignment--making-it-safe-and-honest",
+    
+    "relUrl": "/markdowns/blogs/sample-post.html#stage-3-alignment--making-it-safe-and-honest"
+  },"22": {
+    "doc": "The Stages of LLM Training: From Raw Text to Aligned AI",
+    "title": "Putting It All Together",
+    "content": "The three stages are complementary, not interchangeable. Pre-training provides the knowledge and reasoning substrate; SFT teaches format and basic instruction-following; RLHF/alignment refines preferences, safety, and nuanced helpfulness. A note on inference . After training completes, the model weights are frozen. At inference time, techniques like temperature sampling, top-k / top-p filtering, beam search, and system prompts shape model behaviour — but these are not training stages; they are runtime controls layered on top of the trained weights. ",
+    "url": "/markdowns/blogs/sample-post.html#putting-it-all-together",
+    
+    "relUrl": "/markdowns/blogs/sample-post.html#putting-it-all-together"
+  },"23": {
+    "doc": "The Stages of LLM Training: From Raw Text to Aligned AI",
+    "title": "Emerging Trends",
+    "content": "The three-stage pipeline described here is the dominant paradigm as of 2024–2025, but the field is evolving rapidly. Key directions include: . | Synthetic data — using models to generate their own training data, reducing reliance on human annotation at scale | Test-time compute scaling — shifting inference toward chain-of-thought reasoning and search rather than purely compressing knowledge into weights | Multimodal pre-training — training on text, images, audio, and video jointly from the start | Online RLHF — continuously updating the policy from live user interactions rather than a fixed preference dataset | . ",
+    "url": "/markdowns/blogs/sample-post.html#emerging-trends",
+    
+    "relUrl": "/markdowns/blogs/sample-post.html#emerging-trends"
+  },"24": {
+    "doc": "The Stages of LLM Training: From Raw Text to Aligned AI",
+    "title": "Summary",
+    "content": "| Stage | Objective | Data | Compute | . | Pre-training | Next-token prediction | Trillions of tokens | ~99% of total | . | Supervised fine-tuning | Imitate ideal responses | Thousands–millions of demonstrations | ~0.5% | . | RLHF / alignment | Maximise human preference score | Millions of pairwise comparisons | ~0.5% | . The elegance of this pipeline lies in its division of labour: pre-training provides cheap, scalable knowledge acquisition; SFT injects behaviour format; and RLHF encodes the subtle human judgment that is impossible to capture with scale alone. Together they produce models that are not just knowledgeable, but genuinely useful. ",
+    "url": "/markdowns/blogs/sample-post.html#summary",
+    
+    "relUrl": "/markdowns/blogs/sample-post.html#summary"
+  },"25": {
+    "doc": "S M Nahid Hasan",
+    "title": "S M Nahid Hasan",
+    "content": "# **S M Nahid Hasan** 📍 Dhaka, Bangladesh 📞 +8801788189509 📧 [smhasan.ruet.ece17@gmail.com](mailto:smhasan.ruet.ece17@gmail.com) 🔗 [LinkedIn](https://www.linkedin.com/in/smnahidhasan/) | [GitHub](https://github.com/smnhasan) | [LeetCode](https://leetcode.com/crazy_dreamer/) --- ## **Introduction** NLP / Voice AI Engineer with **2.5+ years** of production experience building and shipping **end-to-end voice and language AI systems**. Proven track record in fine-tuning and deploying **STT, TTS, and LLMs** for multilingual (Bengali & English) products used by thousands on national platforms. Skilled in **RAG, low-latency streaming APIs**, and advanced LLM training (**SFT, DPO, GRPO, LoRA, QLoRA**). --- ## **Education** **Rajshahi University of Engineering & Technology (RUET)** *BSc in Electrical & Computer Engineering* 📅 Jan 2018 – March 2024 * CGPA: **3.29 / 4.00** * Last 4 semesters: **3.60 / 4.00** --- ## **Experience** ### **Software Engineer (Machine Learning)** — Nascenia 📍 Dhaka, Bangladesh | 📅 Jan 2025 – Present * Designed and deployed a **production RAG voice bot** integrating **STT, TTS, and LLMs** with streaming pipelines * Fine-tuned **Whisper-based STT** and **TTS models** for Bengali domain * Applied **Continual Pretraining, SFT, DPO, GRPO, LoRA, QLoRA** for LLM optimization * Delivered **multilingual RAG chatbots** for MyGov, Muktopaath, ISEC, Teachers' Portal, eCourt * Built **retriever & reranker pipelines** and reduced hallucination via prompt engineering * Developed APIs using **FastAPI, Flask, WebSocket** * Conducted **AI workshops at 7+ universities** --- ### **Jr. Software Engineer (Machine Learning)** — Nascenia 📍 Dhaka, Bangladesh | 📅 Oct 2023 – Dec 2024 * Built **RAG chatbot POCs** and fine-tuned LLMs using **LoRA/QLoRA** * Fine-tuned **STT, TTS, and translation models** * Designed **end-to-end chat architecture** with RASA + RAG integration * Developed **retriever, reranker, and prompt optimization pipelines** * Built **rule-based RASA systems** for structured conversations --- ### **Game Developer (Freelance)** — Qubitech 📍 Dhaka, Bangladesh | 📅 Jun 2023 – Sep 2023 * Built **3D multiplayer game** using **Unity (C#), Photon SDK** * Integrated **voice chat (Agora.io)** and backend using **Node.js + MongoDB** --- ## **Research** ### **Published Paper** **Embedded System-Based Malaria Diagnosis using Lightweight Deep Learning** 📖 *International Journal of Imaging Systems and Technology, 2024* 🔗 [https://doi.org/10.1002/ima.23205](https://doi.org/10.1002/ima.23205) ### **Thesis** Multi-task Learning for Skin Lesion Segmentation and Classification using GAN ### **Interests** Voice AI, Speech Processing (STT/TTS), LLMs, Multilingual NLP, Multimodal AI --- ## **Projects** ### **Production Voice AI Pipeline (RAG Voice Bot)** **Tech:** Whisper, FastAPI, LangChain, WebSocket * Built real-time **STT → LLM (RAG) → TTS pipeline** * Delivered streaming voice responses via WebSocket * Integrated **LangChain + LlamaIndex** RAG system --- ### **Multilingual RAG Chatbot Platform (A2i - Govt. of Bangladesh)** **Tech:** RASA, LangChain, LlamaIndex, Ollama, FastAPI, Docker * Developed **7 production chatbots** serving thousands daily * Built **automated knowledge pipelines & RAG evaluation (RAGAS)** * Implemented **zero-downtime deployments & analytics** --- ## **Technical Skills** ### **Voice / Speech** * STT (Whisper Fine-tuning), TTS, Translation Models * Streaming Voice Pipelines, Multilingual ASR ### **LLM & NLP** * LangChain, LlamaIndex, Hugging Face * LoRA, QLoRA, SFT, DPO, GRPO * RAG, Prompt Engineering, RAGAS, RASA ### **ML / DL** * PyTorch, TensorFlow, Scikit-learn * Transformer Architectures ### **Backend & DevOps** * FastAPI, Flask, WebSocket * Docker, Fabric, REST & Streaming APIs ### **Databases** * ChromaDB, FAISS, Pinecone * Redis, MySQL, MongoDB, Firebase ### **Languages** * Python, C++, C#, JavaScript, HTML, CSS --- ## **Achievements** * 🥈 Freshers’ Runner-up — RUET GyanJam Programming Contest * 🏆 67th — KUET IUPC 2019 * 🏆 62nd — DUET IUPC 2019 * 💻 Solved **1500+ problems** across Codeforces, LeetCode, AtCoder * 🧠 Participated in **150+ programming contests** --- ## **References** ### **Md. Robiul Islam** Assistant Professor, RUET 📞 +8801918744571 📧 [robiul@ece.ruet.ac.bd](mailto:robiul@ece.ruet.ac.bd) ### **Nayeem Hasan** Site Reliability Engineer, Optimizely 📞 +8801771199905 📧 [nayeem.ruet.cse@gmail.com](mailto:nayeem.ruet.cse@gmail.com) ",
+    "url": "/markdowns/resume.html",
+    
+    "relUrl": "/markdowns/resume.html"
+  }
+}
